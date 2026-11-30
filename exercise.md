@@ -9,6 +9,7 @@ Before starting this exercise, create a new branch called practice/[first name]
     *A bad commit message is "Added file" as it isn't specific while file it is referring to while a good commit message such as "Increased the clarity of question 4" is good because it explains what it changed and the intention behind it*
 
 2. Commit your answer
+(done)
 
 3. Notice in the changes window there is now an option called "publish branch". Press that button, then when it finishes open the repository on Github.
     1. Select the branches button. ![GitHub branch](assets/github_branch.png) Your branch should now be listed. 
