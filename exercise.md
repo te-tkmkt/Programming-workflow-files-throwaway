@@ -6,9 +6,10 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 1. Look at the previous commit messages in this repo. Find an example of a good commit message and a bad one. Quote the messages below, and explain why they are good or bad. 
 
-    *[your answer here]*
+    *A bad commit message is "Added file" as it isn't specific while file it is referring to while a good commit message such as "Increased the clarity of question 4" is good because it explains what it changed and the intention behind it*
 
 2. Commit your answer
+(done)
 
 3. Notice in the changes window there is now an option called "publish branch". Press that button, then when it finishes open the repository on Github.
     1. Select the branches button. ![GitHub branch](assets/github_branch.png) Your branch should now be listed. 
@@ -16,8 +17,8 @@ Before starting this exercise, create a new branch called practice/[first name]
 
 4. Checkout main again, then create a new branch from main. Name this branch practice/[last name]
 5. Answer below based on whether you are working in a codespace or on your computer:
-    1. Where are you working on this file? _____
-    2. Is where you are working on this file a clone of the repo? Why or why not?
+    1. Where are you working on this file? Chromebook
+    2. Is where you are working on this file a clone of the repo? Why or why not? Yes it is a clone of the repository as it is a copy of the repo.
 6. Commit your answer to question 4.
 7. pull your practice/[first name] branch into this branch. (use either pull from in vscode or the command line.)
 
